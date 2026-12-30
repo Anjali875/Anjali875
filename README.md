@@ -1,5 +1,5 @@
 #  About Me:
-🔭 I’m currently working on AI-powered projects, Python applications, and improving my development skills through hands-on projects.<br>👯 I’m looking to collaborate on beginner-friendly AI/ML, web development, and open-source projects.<br>🤝 I’m looking for help with machine Learning, backend development, and building scalable AI applications.<br>🌱 I’m currently learning Python, Data Structures & Algorithms in Java, HTML/CSS/JavaScript, AI and Machine Learning<br>
+🔭 I’m currently working on AI-powered projects, Python applications, and improving my development skills through hands-on projects.<br>👯 I’m looking to collaborate on AI/ML and open-source projects.<br>🤝 I’m looking for help with machine Learning, backend development, and building scalable AI applications.<br>🌱 I’m currently learning Python, Data Structures & Algorithms in Java, HTML/CSS/JavaScript, AI and Machine Learning<br>
 
 
 ## 🌐 Socials:
